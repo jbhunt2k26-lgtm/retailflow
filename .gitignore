@@ -1,4 +1,5 @@
 data/raw/*.csv
+data/landing/
 .venv/
 __pycache__/
 .env
